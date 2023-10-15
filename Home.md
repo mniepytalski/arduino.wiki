@@ -4,11 +4,11 @@ This is simple arduino system based on classical Leonardo ETH board.
 Goal of this project is automate watering plants.
 
 Logic is very simple.  
-* a. Pumps work every day about 8:00am. 
-* b. Two first days are skipped.
-* c. Time of working pumps depends from environment temperature.
-* d. There are two keyboard buttons, each per pump. Pressing button launch pump.
-* e. We have status screen that show us important status information
+1. Pumps work every day about 8:00am. 
+2. Two first days are skipped.
+3. Time of working pumps depends from environment temperature.
+4. There are two keyboard buttons, each per pump. Pressing button launch pump.
+5. We have status screen that show us important status information
  .code version
  .date and time
  .work days counter
